@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_ArmorPenetration.Label>平均护甲穿透</LordKuper.Common.Stats.LK_MeleeWeapons_ArmorPenetration.Label>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_ArmorPenetration.Description>武器每次命中目标时忽略的平均护甲量</LordKuper.Common.Stats.LK_MeleeWeapons_ArmorPenetration.Description>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_DpsSharp.Label>DPS（穿刺）</LordKuper.Common.Stats.LK_MeleeWeapons_DpsSharp.Label>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_DpsSharp.Description>平均每秒穿刺伤害</LordKuper.Common.Stats.LK_MeleeWeapons_DpsSharp.Description>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_DpsBlunt.Label>DPS（钝击）</LordKuper.Common.Stats.LK_MeleeWeapons_DpsBlunt.Label>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_DpsBlunt.Description>平均每秒钝击伤害</LordKuper.Common.Stats.LK_MeleeWeapons_DpsBlunt.Description>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_TechLevel.Label>科技等级</LordKuper.Common.Stats.LK_MeleeWeapons_TechLevel.Label>
+        <LordKuper.Common.Stats.LK_MeleeWeapons_TechLevel.Description>武器的科技等级</LordKuper.Common.Stats.LK_MeleeWeapons_TechLevel.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Dpsa.Label>平均 DPSA</LordKuper.Common.Stats.LK_RangedWeapons_Dpsa.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Dpsa.Description>根据武器精度调整后的平均每秒伤害</LordKuper.Common.Stats.LK_RangedWeapons_Dpsa.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaClose.Label>DPSA（近距）</LordKuper.Common.Stats.LK_RangedWeapons_DpsaClose.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaClose.Description>近距射击根据武器精度调整后的每秒伤害</LordKuper.Common.Stats.LK_RangedWeapons_DpsaClose.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaShort.Label>DPSA（短距）</LordKuper.Common.Stats.LK_RangedWeapons_DpsaShort.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaShort.Description>短距射击根据武器精度调整后的每秒伤害</LordKuper.Common.Stats.LK_RangedWeapons_DpsaShort.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaMedium.Label>DPSA（中距）</LordKuper.Common.Stats.LK_RangedWeapons_DpsaMedium.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaMedium.Description>中距射击根据武器精度调整后的每秒伤害</LordKuper.Common.Stats.LK_RangedWeapons_DpsaMedium.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaLong.Label>DPSA（远距）</LordKuper.Common.Stats.LK_RangedWeapons_DpsaLong.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_DpsaLong.Description>远距射击根据武器精度调整后的每秒伤害</LordKuper.Common.Stats.LK_RangedWeapons_DpsaLong.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Damage.Label>伤害</LordKuper.Common.Stats.LK_RangedWeapons_Damage.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Damage.Description>武器单次命中造成的伤害量</LordKuper.Common.Stats.LK_RangedWeapons_Damage.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Range.Label>射程</LordKuper.Common.Stats.LK_RangedWeapons_Range.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Range.Description>武器的最大射程</LordKuper.Common.Stats.LK_RangedWeapons_Range.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Warmup.Label>瞄准时间</LordKuper.Common.Stats.LK_RangedWeapons_Warmup.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_Warmup.Description>远程攻击从开始瞄准到发射之间经过的时间</LordKuper.Common.Stats.LK_RangedWeapons_Warmup.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_BurstShotCount.Label>连发次数</LordKuper.Common.Stats.LK_RangedWeapons_BurstShotCount.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_BurstShotCount.Description>武器每次连发射击的弹数</LordKuper.Common.Stats.LK_RangedWeapons_BurstShotCount.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_TicksBetweenBurstShots.Label>连发间隔</LordKuper.Common.Stats.LK_RangedWeapons_TicksBetweenBurstShots.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_TicksBetweenBurstShots.Description>连发射击之间经过的游戏刻数</LordKuper.Common.Stats.LK_RangedWeapons_TicksBetweenBurstShots.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_ArmorPenetration.Label>平均护甲穿透</LordKuper.Common.Stats.LK_RangedWeapons_ArmorPenetration.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_ArmorPenetration.Description>武器每次命中目标时忽略的平均护甲量</LordKuper.Common.Stats.LK_RangedWeapons_ArmorPenetration.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_StoppingPower.Label>制止力</LordKuper.Common.Stats.LK_RangedWeapons_StoppingPower.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_StoppingPower.Description>武器命中会使命中者踉跄，在数秒内减慢其移动速度</LordKuper.Common.Stats.LK_RangedWeapons_StoppingPower.Description>
+        <LordKuper.Common.Stats.LK_RangedWeapons_TechLevel.Label>科技等级</LordKuper.Common.Stats.LK_RangedWeapons_TechLevel.Label>
+        <LordKuper.Common.Stats.LK_RangedWeapons_TechLevel.Description>武器的科技等级</LordKuper.Common.Stats.LK_RangedWeapons_TechLevel.Description>
+        <LordKuper.Common.Stats.LK_Tools_WorkType.Label>工作类型相关属性</LordKuper.Common.Stats.LK_Tools_WorkType.Label>
+        <LordKuper.Common.Stats.LK_Tools_WorkType.Description>按工作类型规则影响性能的物品属性</LordKuper.Common.Stats.LK_Tools_WorkType.Description>
+        <LordKuper.Common.Stats.LK_Tools_TechLevel.Label>科技等级</LordKuper.Common.Stats.LK_Tools_TechLevel.Label>
+        <LordKuper.Common.Stats.LK_Tools_TechLevel.Description>工具的科技等级</LordKuper.Common.Stats.LK_Tools_TechLevel.Description>
+        <LordKuper.Common.Actions.Add>添加</LordKuper.Common.Actions.Add>
+        <LordKuper.Common.Actions.Refresh>刷新</LordKuper.Common.Actions.Refresh>
+        <LordKuper.Common.WorkTypeThingRuleWidget.SelectWorkType>选择工作类型</LordKuper.Common.WorkTypeThingRuleWidget.SelectWorkType>
+        <LordKuper.Common.WorkTypeThingRuleWidget.NoRuleSelected>使用上方按钮选择工作类型。</LordKuper.Common.WorkTypeThingRuleWidget.NoRuleSelected>
+        <LordKuper.Common.WorkTypeThingRuleWidget.StatWeightsLabel>属性权重</LordKuper.Common.WorkTypeThingRuleWidget.StatWeightsLabel>
+        <LordKuper.Common.WorkTypeThingRuleWidget.StatWeightsTooltip>用于计算特定物品得分的属性权重。\n属性权重越高，该属性值越高的物品得分越高。</LordKuper.Common.WorkTypeThingRuleWidget.StatWeightsTooltip>
+        <LordKuper.Common.WorkTypeThingRuleWidget.AvailableItemsLabel>可用物品</LordKuper.Common.WorkTypeThingRuleWidget.AvailableItemsLabel>
+        <LordKuper.Common.WorkTypeThingRuleWidget.AvailableItemsTooltip>具有上述至少一项属性的物品列表，按得分降序排列。</LordKuper.Common.WorkTypeThingRuleWidget.AvailableItemsTooltip>
+</LanguageData>

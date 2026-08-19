@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+        <ASF_XStacks>{0} 堆</ASF_XStacks>
+        <ASF_Empty>空</ASF_Empty>
+        <ASF_MapFilled>地图已满。</ASF_MapFilled>
+        <ASF_SettingContentsTabSelection>自适应存储建筑上显示的内容标签页：</ASF_SettingContentsTabSelection>
+        <ASF_SettingContentsTabDescription>即选中建筑时左下角面板上显示"内容"的标签页。选择"无"则通过右侧的"选择 x"按钮以原版方式显示内容。</ASF_SettingContentsTabDescription>
+        <ASF_MaxNumStacks>每格最大堆叠数</ASF_MaxNumStacks>
+        <ASF_MaxNumStacksDesc>单个格子上可放置的最大堆叠数。占地两格的建筑容量为两倍。\n\n注意其他因素可能减少存储容量。</ASF_MaxNumStacksDesc>
+        <ASF_DropSpecificCount>指定数量取出</ASF_DropSpecificCount>
+        <ASF_TotalStorageCapacity>总存储容量</ASF_TotalStorageCapacity>
+        <ASF_StorageCapacityDescriptionCustomized>此存储建筑所有格子合计可容纳的最大堆叠数。\n\n{sizeX} * {sizeZ} 格，每格容量单独设置。</ASF_StorageCapacityDescriptionCustomized>
+        <ASF_StorageCapacityDescriptionStacksPerCell>此存储建筑所有格子合计可容纳的最大堆叠数。\n\n{sizeX} * {sizeZ} 格，每格最大容量 {maxItemsInCell} 堆。</ASF_StorageCapacityDescriptionStacksPerCell>
+        <ASF_AutomaticallyOpenContentsTab>自动打开内容标签页</ASF_AutomaticallyOpenContentsTab>
+        <ASF_AutomaticallyOpenContentsTabDescription>启用后，选中存储建筑时自动打开其内容标签页，为空时打开存储设置。</ASF_AutomaticallyOpenContentsTabDescription>
+        <ASF_HideLabelsZoomSetting>缩远时隐藏标签</ASF_HideLabelsZoomSetting>
+        <ASF_HideLabelsZoomDescription>影响地图上显示的标签，如 [ 数量 ] 或 物品 xY。启用后仅在近距缩放时显示。</ASF_HideLabelsZoomDescription>
+        <ASF_HideLabelsMouseOverSetting>鼠标悬停前隐藏标签</ASF_HideLabelsMouseOverSetting>
+        <ASF_HideLabelsMouseOverDescription>影响地图上显示的标签，如 [ 数量 ] 或 物品 xY。启用后仅当鼠标指向时显示。启用 Toggleable Overlays 模组时由其覆盖此设置。</ASF_HideLabelsMouseOverDescription>
+        <ASF_DefaultLabelStyleSetting>默认标签样式</ASF_DefaultLabelStyleSetting>
+        <ASF_DefaultLabelStyleDescription>地图上存储标签的显示方式。单个建筑可在其配置中覆盖此设置。</ASF_DefaultLabelStyleDescription>
+        <ASF_MaxZoomLevelSetting>最大缩放等级</ASF_MaxZoomLevelSetting>
+        <ASF_MaxZoomLevelDescription>显示标签的最大缩放等级。超过此等级后标签将被隐藏。</ASF_MaxZoomLevelDescription>
+        <ASF_OtherItems>其他物品</ASF_OtherItems>
+</LanguageData>
